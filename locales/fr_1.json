@@ -1,0 +1,20 @@
+{
+    "ui": {
+            "select_language": "Sélectionner la langue :",
+            "not_enough_money": "Pas assez d'argent !",
+            "items": {
+                "item_1": "Big Mac",
+                "item_2": "Billet de cinéma",
+                "item_3": "Livre",
+                "item_4": "Jeu vidéo",
+                "item_5": "Écouteurs",
+                "item_6": "Smartphone",
+                "item_7": "Bicyclette",
+                "item_8": "Ordinateur portable",
+                "item_9": "Voiture",
+                "item_10": "Maison",
+                "item_11": "Yacht",
+                "item_12": "Jet privé"
+        }
+    }
+}

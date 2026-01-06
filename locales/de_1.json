@@ -1,0 +1,28 @@
+{
+    "ui": {
+        "title": "Gib Bill Gates' Geld aus",
+        "remaining_budget": "Verbleibendes Budget: {amount}",
+        "total_spent": "Gesamtausgaben: {amount}",
+        "owned": "Besitzt: {count}",
+        "buy": "Kaufen",
+        "sell": "Verkaufen",
+        "reset": "Zurücksetzen",
+        "select_language": "Sprache auswählen:",
+        "not_enough_money": "Nicht genug Geld!",
+        "quantity": "Menge",
+        "items": {
+            "item_1": "Big Mac",
+            "item_2": "Kinokarte",
+            "item_3": "Buch",
+            "item_4": "Videospiel",
+            "item_5": "Kopfhörer",
+            "item_6": "Smartphone",
+            "item_7": "Fahrrad",
+            "item_8": "Laptop",
+            "item_9": "Auto",
+            "item_10": "Haus",
+            "item_11": "Yacht",
+            "item_12": "Privatjet"
+        }
+    }
+}

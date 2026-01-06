@@ -1,0 +1,28 @@
+{
+    "ui": {
+        "title": "Dépenser l’argent de Bill Gates",
+        "remaining_budget": "Budget restant : {amount}",
+        "total_spent": "Total dépensé : {amount}",
+        "owned": "Possédé : {count}",
+        "buy": "Acheter",
+        "sell": "Vendre",
+        "reset": "Réinitialiser",
+        "select_language": "Sélectionner la langue :",
+        "not_enough_money": "Pas assez d'argent !",
+        "quantity": "Quantité",
+        "items": {
+            "item_1": "Big Mac",
+            "item_2": "Billet de cinéma",
+            "item_3": "Livre",
+            "item_4": "Jeu vidéo",
+            "item_5": "Écouteurs",
+            "item_6": "Smartphone",
+            "item_7": "Bicyclette",
+            "item_8": "Ordinateur portable",
+            "item_9": "Voiture",
+            "item_10": "Maison",
+            "item_11": "Yacht",
+            "item_12": "Jet privé"
+        }
+    }
+}

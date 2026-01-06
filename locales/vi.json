@@ -1,0 +1,28 @@
+{
+    "ui": {
+        "title": "Tiêu tiền của Bill Gates",
+        "remaining_budget": "Ngân sách còn lại: {amount}",
+        "total_spent": "Tổng chi tiêu: {amount}",
+        "owned": "Sở hữu: {count}",
+        "buy": "Mua",
+        "sell": "Bán",
+        "reset": "Đặt lại",
+        "select_language": "Chọn ngôn ngữ:",
+        "not_enough_money": "Không đủ tiền!",
+        "quantity": "Số lượng",
+        "items": {
+            "item_1": "Big Mac",
+            "item_2": "Vé xem phim",
+            "item_3": "Sách",
+            "item_4": "Trò chơi điện tử",
+            "item_5": "Tai nghe",
+            "item_6": "Điện thoại thông minh",
+            "item_7": "Xe đạp",
+            "item_8": "Máy tính xách tay",
+            "item_9": "Ô tô",
+            "item_10": "Nhà",
+            "item_11": "Du thuyền",
+            "item_12": "Máy bay riêng"
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "ui": {
+        "title": "ビル・ゲイツのお金を使う",
+        "remaining_budget": "残りの予算: {amount}",
+        "total_spent": "合計支出: {amount}",
+        "owned": "所有: {count}",
+        "buy": "購入",
+        "sell": "売却",
+        "reset": "リセット",
+        "select_language": "言語を選択:",
+        "not_enough_money": "お金が足りません！",
+        "quantity": "数量",
+        "items": {
+            "item_1": "ビッグマック",
+            "item_2": "映画チケット",
+            "item_3": "本",
+            "item_4": "ビデオゲーム",
+            "item_5": "ヘッドフォン",
+            "item_6": "スマートフォン",
+            "item_7": "自転車",
+            "item_8": "ラップトップ",
+            "item_9": "車",
+            "item_10": "家",
+            "item_11": "ヨット",
+            "item_12": "プライベートジェット"
+        }
+    }
+}

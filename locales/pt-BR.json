@@ -1,0 +1,28 @@
+{
+    "ui": {
+        "title": "Gaste o dinheiro de Bill Gates",
+        "remaining_budget": "Orçamento restante: {amount}",
+        "total_spent": "Total gasto: {amount}",
+        "owned": "Possuído: {count}",
+        "buy": "Comprar",
+        "sell": "Vender",
+        "reset": "Reiniciar",
+        "select_language": "Selecione o idioma:",
+        "not_enough_money": "Dinheiro insuficiente!",
+        "quantity": "Quantidade",
+        "items": {
+            "item_1": "Big Mac",
+            "item_2": "Ingresso de cinema",
+            "item_3": "Livro",
+            "item_4": "Videogame",
+            "item_5": "Fones de ouvido",
+            "item_6": "Smartphone",
+            "item_7": "Bicicleta",
+            "item_8": "Laptop",
+            "item_9": "Carro",
+            "item_10": "Casa",
+            "item_11": "Iate",
+            "item_12": "Jato particular"
+        }
+    }
+}

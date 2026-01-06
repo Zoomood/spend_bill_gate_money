@@ -1,0 +1,28 @@
+{
+    "ui": {
+        "title": "Spend Bill Gates' Money",
+        "remaining_budget": "Remaining budget: {amount}",
+        "total_spent": "Total spent: {amount}",
+        "owned": "Owned: {count}",
+        "buy": "Buy",
+        "sell": "Sell",
+        "reset": "Reset",
+        "select_language": "Select Language:",
+        "not_enough_money": "Not enough money!",
+        "quantity": "Quantity",
+        "items": {
+            "item_1": "Big Mac",
+            "item_2": "Movie Ticket",
+            "item_3": "Book",
+            "item_4": "Video Game",
+            "item_5": "Headphones",
+            "item_6": "Smartphone",
+            "item_7": "Bicycle",
+            "item_8": "Laptop",
+            "item_9": "Car",
+            "item_10": "House",
+            "item_11": "Yacht",
+            "item_12": "Private Jet"
+        }
+    }
+}

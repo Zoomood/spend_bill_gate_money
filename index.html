@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spend Bill Gates' Money</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>ß
+    <div class="container">
+        <header>
+            <h1>Spend Bill Gates' Money</h1>
+            <div class="budget-info">
+                <p id="remaining-budget">Remaining budget: $100,000,000,000</p>
+                <p id="total-spent">Total spent: $0</p>
+            </div>
+            <div class="language-selector">
+                <label for="language">Select Language:</label>
+                <select id="language">
+                    <option value="en">English</option>
+                    <option value="pseudo">Pseudolocalisation</option>
+                    <option value="de_1">German_1</option>
+                    <option value="de_2">German_2</option>
+                    <option value="fr_1">French_1</option>
+                    <option value="fr_2">French_2</option>
+                    <option value="pt-BR">Portuguese (Brazil)</option>
+                    <option value="ja">Japanese</option>
+                    <option value="ar_1">Arabic_1</option>
+                    <option value="ar_2">Arabic_2</option>
+                    <option value="vi">Vietnamese</option>   
+                </select>
+            </div>
+        </header>
+        <main>
+            <div class="items-container" id="items-container">
+                <!-- Items will be dynamically inserted here -->
+            </div>
+        </main>
+        <footer>
+            <button id="reset-button">Reset</button>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
